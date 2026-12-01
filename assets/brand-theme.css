@@ -103,6 +103,8 @@ body.design-one { background:var(--brand-canvas); color:var(--brand-ink); }
 .design-one .story-copy h2,.design-one .film-caption strong { color:var(--brand-ink); }
 .design-one .parallax-viewport { border-color:#d9e5ee; box-shadow:0 14px 25px -20px #55758e38; }
 .design-one .faq-list summary { color:var(--brand-ink); }
+.design-one .faq-list summary:focus-visible { outline-offset:-3px; border-radius:8px; }
+.design-one .faq-list p a { color:var(--brand-cobalt); text-decoration:underline; text-underline-offset:3px; }
 .design-one .faq-list details { border-bottom-color:#dbe6ee; }
 .design-one .faq-chevron { color:var(--brand-cobalt); border-color:#d0daef; background:#f3f7ff; }
 .design-one #download .download-panel { background:radial-gradient(ellipse at 95% 5%,#00d68a30,transparent 50%),linear-gradient(150deg,#007950,#416c86 49%,#2038ae 95%); }
