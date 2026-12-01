@@ -1,0 +1,78 @@
+/* One conversation, in the hero. Replies scroll inside this panel, never the page. */
+.hero-stage { overflow-anchor:none; }
+.hero-chat-toolbar { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:12px; padding:0 1px 10px; border-bottom:1px solid #e3eee9; }
+.hero-chat-identity { display:flex; align-items:center; gap:9px; color:#173f6c; font-size:14px; font-weight:600; }
+.hero-chat-identity > img { flex-shrink:0; object-fit:contain; }
+.hero-chat-identity > span { display:flex; align-items:center; gap:9px; }
+.hero-chat-identity small { padding:3px 7px; border-radius:100px; background:#effaf5; color:#39715f; font-size:12px; font-weight:500; letter-spacing:.03em; }
+.hero-chat-toolbar button[data-chat-reset] { gap:7px; min-height:44px; padding:8px 10px; border:1px solid #d9e9e1; border-radius:11px; background:#f7fcf9; color:#386657; font-size:12px; font-weight:500; box-shadow:none; }
+.hero-chat-toolbar button[data-chat-reset]:hover { background:#edf8f1; }
+.hero-composer .hero-chat-messages { display:flex; flex-direction:column; gap:14px; height:clamp(180px,27svh,270px); min-height:0; max-height:none; overflow-y:auto; overscroll-behavior:contain; overflow-anchor:none; scrollbar-width:thin; scrollbar-color:#bad9cd #f7fbf9; scrollbar-gutter:stable; margin:0 0 14px; padding:9px 6px 9px 1px; border-radius:10px; background:#fff; text-align:left; }
+.hero-chat-messages .message { flex-shrink:0; margin:0; gap:10px; }
+.hero-chat-messages .message-avatar { width:27px; min-width:27px; height:29px; font-size:12px; }
+.hero-chat-messages .message-bubble { max-width:100%; padding:13px 15px; border-radius:16px; color:#274364; font-size:15px; }
+.hero-chat-messages .message-text { white-space:pre-line; overflow-wrap:anywhere; font-size:15px; line-height:1.8; }
+.hero-chat-messages [lang="bn"] { font-size:16px; line-height:1.9; }
+.hero-chat-messages .user-message .message-bubble { background:#e4f4ed; color:#265346; border-color:#e4f4ed; }
+.hero-chat-messages .assistant-message .message-bubble { background:#f4f8fc; border-color:#e0e9f0; }
+.hero-chat-messages .typing-message { padding-left:37px; }
+.hero-chat-messages .typing-message .message-bubble { min-height:38px; display:flex; align-items:center; gap:4px; }
+.hero-chat-messages .message-with-doctors { width:100%; max-width:none; }
+.hero-chat-messages .message-with-doctors .message-bubble { width:100%; min-width:0; }
+.hero-chat-messages .demo-doctor-heading { font-size:17px; }
+.hero-chat-messages .demo-doctor-card { padding:14px; }
+.hero-chat-messages .demo-doctor-identity h5 { font-size:16px; }
+.hero-chat-messages .demo-doctor-qualifications { font-size:13px; }
+.hero-chat-messages .demo-doctor-fee > span { font-size:12px; }
+.hero-chat-messages .demo-example-note { font-size:13px; }
+.hero-chat-messages .chat-app-card { margin-top:12px; }
+.hero-composer.chat-started { max-width:800px; box-shadow:0 12px 32px #137a6626; }
+.hero-composer.chat-started textarea { height:58px; min-height:58px; max-height:160px; }
+.hero-has-conversation .hero-description,.hero-has-conversation .hero-steps { display:none; }
+.hero-has-conversation .conversation-hero { padding-bottom:36px; }
+.hero-has-conversation .hero-examples { margin-top:14px; }
+
+/* The original connection graphic now has a full-width presentation. */
+.design-one .stacked-care.container { width:calc(100% - 24px); max-width:none; margin-top:42px; }
+.design-one .stacked-care .care-connection-strip { width:100%; max-width:none; grid-template-columns:250px minmax(0,1fr); gap:56px; padding:24px max(40px,calc((100vw - 1180px)/2)); border-radius:28px; background:linear-gradient(110deg,#eaf5fc,#effaf3); }
+.design-one .stacked-care .care-network { width:250px; max-width:100%; }
+.design-one .stacked-care .care-connection-strip .eyebrow { font-size:13px; }
+.design-one .stacked-care .care-connection-strip h3 { margin-block:13px; font-size:clamp(27px,2.3vw,36px); line-height:1.25; }
+.design-one .stacked-care .care-connection-strip p { max-width:750px; font-size:16px; line-height:1.85; }
+@media (max-width:1000px) {
+  .design-one .stacked-care .care-connection-strip { grid-template-columns:200px minmax(0,1fr); gap:30px; padding:24px 32px; }
+  .design-one .stacked-care .care-network { width:200px; }
+  .design-one .stacked-care .care-connection-strip p { font-size:15px; }
+}
+@media (max-width:600px) {
+  .hero-chat-toolbar { gap:8px; margin-bottom:9px; padding-bottom:8px; }
+  .hero-chat-identity { font-size:13px; gap:7px; }
+  .hero-chat-identity > span { gap:6px; }
+  .hero-chat-identity small { font-size:12px; padding-inline:5px; letter-spacing:0; }
+  .hero-chat-toolbar button[data-chat-reset] { min-height:44px; padding-inline:9px; white-space:nowrap; }
+  .hero-composer .hero-chat-messages { height:clamp(180px,27svh,250px); padding:7px 3px 7px 0; gap:12px; }
+  .hero-chat-messages .message { gap:7px; }
+  .hero-chat-messages .message-avatar { width:24px; min-width:24px; font-size:12px; }
+  .hero-chat-messages .message-bubble { padding:12px; }
+  .hero-chat-messages .message-text { font-size:14px; }
+  .hero-chat-messages [lang="bn"] { font-size:16px; }
+  .hero-chat-messages .demo-doctor-card { padding:12px; }
+  .hero-chat-messages .demo-doctor-identity h5 { font-size:14px; }
+  .hero-chat-messages .typing-message { padding-left:31px; }
+  .hero-composer.chat-started textarea { height:58px; min-height:58px; }
+  .hero-has-conversation .conversation-hero { padding-bottom:28px; }
+  .design-one .stacked-care.container { width:calc(100% - 20px); margin-top:30px; }
+  .design-one .stacked-care .care-connection-strip { grid-template-columns:minmax(0,1fr); gap:5px; text-align:center; padding:24px 22px 27px; border-radius:25px; }
+  .design-one .stacked-care .care-network { width:145px; }
+  .design-one .stacked-care .care-connection-strip h3 { font-size:25px; margin-block:11px; }
+  .design-one .stacked-care .care-connection-strip p { font-size:14px; }
+}
+@media (max-width:370px) {
+  .hero-chat-identity small { display:none; }
+  .hero-chat-messages .demo-doctor-identity { gap:8px; }
+  .hero-chat-messages .demo-doctor-avatar { width:36px; height:36px; flex-basis:36px; }
+  .hero-chat-messages .chat-app-card { padding:9px; }
+  .hero-chat-messages .chat-app-card-cta { gap:3px; }
+  .design-one .stacked-care .care-connection-strip { padding-inline:20px; }
+  .design-one .stacked-care .care-connection-strip h3 { font-size:23px; }
+}

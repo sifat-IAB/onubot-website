@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="assets/refresh.css">
   <link rel="stylesheet" href="assets/design-one.css">
   <link rel="stylesheet" href="assets/card-stack.css">
+  <link rel="stylesheet" href="assets/hero-chat.css">
   <script type="module" src="app.mjs"></script>
 </head>
 <body class="design-one">
@@ -52,7 +53,7 @@
       <nav class="desktop-nav" aria-label="Main navigation"><a href="#capabilities">Why Onubot</a><a href="#features">Patients &amp; doctors</a><a href="#concerns">Explore examples</a><a href="#faq">FAQ</a></nav>
       <a class="button nav-download store-link" href="https://play.google.com/store/apps/details?id=com.anchorblock.onubot" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-play"/></svg>Google Play</a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
-      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#capabilities">Why Onubot</a><a href="#features">Patients &amp; doctors</a><a href="#ocr-clarity">Prescription clarity</a><a href="#concerns">Explore examples</a><a href="#demo">App Preview</a><a href="#faq">FAQ</a><a href="#download">Get the app</a></nav>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#capabilities">Why Onubot</a><a href="#features">Patients &amp; doctors</a><a href="#ocr-clarity">Prescription clarity</a><a href="#concerns">Explore examples</a><a href="#hero-preview-form">App Preview</a><a href="#faq">FAQ</a><a href="#download">Get the app</a></nav>
     </header>
 
     <main id="main">
@@ -63,15 +64,18 @@
           <h1 id="hero-title">Hi, I’m Onu.<br><span>How are you feeling today?</span></h1>
           <p class="hero-description">A little support for your health questions, prescriptions,<br class="desktop-break"> and finding the right doctor. In বাংলা or English.</p>
           <form id="hero-preview-form" class="hero-composer" data-preview-composer>
+            <div class="hero-chat-toolbar" data-chat-toolbar hidden><span class="hero-chat-identity"><img src="assets/onubot-mark.png" width="20" height="27" alt=""><span>Onubot <small>APP PREVIEW</small></span></span><button type="button" data-chat-reset>New chat <span aria-hidden="true">↺</span></button></div>
+            <div id="chat-messages" class="chat-messages hero-chat-messages" role="log" aria-label="Your Onubot preview conversation" aria-live="polite" aria-relevant="additions" hidden></div>
+            <template id="hero-app-card"><a class="chat-app-card" href="#download" aria-label="Explore Onubot and go to the app download section"><span class="chat-app-card-logo"><img src="assets/onubot-mark.png" width="34" height="45" alt=""></span><span class="chat-app-card-copy"><strong>Onubot</strong><span class="chat-app-card-cta">Get the app<svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></span></span></a></template>
             <label class="sr-only" for="hero-question">Your question for the Onubot product preview</label>
             <textarea id="hero-question" name="question" rows="3" maxlength="1000" placeholder="Tell me what’s on your mind…" aria-describedby="hero-question-examples" required></textarea>
             <span id="hero-question-examples" class="sr-only">Example questions: আমার মাথা ব্যথা করছে। ডাক্তার দেখাবো।</span>
             <span class="hero-typing-hint" data-typing-hint lang="bn" aria-hidden="true" hidden><span data-typing-text></span><span class="typing-hint-caret"></span></span>
-            <div class="composer-bottom"><span><span class="composer-dot" aria-hidden="true"></span> বাংলা &amp; English</span><button type="submit" disabled>Ask Onu<svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></div>
+            <div class="composer-bottom"><span><span class="composer-dot" aria-hidden="true"></span> বাংলা &amp; English</span><button type="submit" disabled><span>Ask Onu</span><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></div>
             <p class="composer-status" data-composer-status role="status" hidden></p>
           </form>
           <p class="hero-preview-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Interactive app preview · No live AI connected</p>
-          <noscript><p class="hero-preview-note">Explore the <a href="#demo">example conversation</a> or <a href="#download">get the app</a>.</p></noscript>
+          <noscript><p class="hero-preview-note"><a href="#download">Get Onubot on Google Play</a> to explore the app.</p></noscript>
           <div class="hero-examples" aria-label="Example questions"><span>Try asking</span><button type="button" data-preview-prompt="Matha betha korse">Matha betha korse <span aria-hidden="true">↗</span></button><button type="button" data-preview-prompt="How does prescription scanning work?">Help with a prescription <span aria-hidden="true">↗</span></button><button type="button" data-preview-prompt="Cardiology doctor book korbo">Find a doctor <span aria-hidden="true">↗</span></button></div>
           <ol class="hero-steps">
             <li><span class="step-number">01</span><div><h2>Start with a conversation</h2><p>Share what’s on your mind, in words that feel natural.</p></div></li>
@@ -193,7 +197,7 @@
               <text class="care-together" x="180" y="330" text-anchor="middle">A little closer, together.</text>
             </svg>
           </div>
-            <div><span class="eyebrow">BETTER, TOGETHER</span><h3>A thoughtful connection.<br>Between you and your doctor.</h3><p>One place for your questions, appointments, and the next step in your care.</p></div>
+            <div><span class="eyebrow">BETTER, TOGETHER</span><h3>A thoughtful connection. <br>Between you and your doctor.</h3><p>One place for your questions, appointments, and the next step in your care.</p></div>
           </div></div>
       </section>
 
@@ -212,17 +216,7 @@
       </section>
 
 
-<section id="demo" class="section demo-section container">
-        <div class="section-heading"><span class="eyebrow"><svg class="icon"><use href="#i-chat"/></svg>INTERACTIVE PREVIEW</span><h2>A conversation.<br>A little more clarity.</h2><p>Start in বাংলা or English. Explore a short example, or ask a question of your own.</p></div>
-        <div class="chat-window"><div class="chat-header"><span class="chat-logo"><img src="assets/onubot-mark.png" width="26" height="35" alt="Onubot logo"></span><div><h3>Onubot health companion</h3><p>বাংলা &amp; English</p></div><span class="simulation-badge">APP PREVIEW</span><div class="chat-header-actions"><button class="chat-expand" type="button" aria-expanded="false" aria-controls="chat-messages" aria-label="Read the full example conversation">Read full</button><button class="reset-chat" type="button" aria-label="Reset conversation">Reset</button></div></div>
-          <div id="chat-messages" class="chat-messages" role="log" aria-label="Demo conversation" aria-live="polite" aria-relevant="additions">
-            <div class="message assistant-message"><span class="message-avatar" aria-hidden="true"><img src="assets/onubot-mark.png" width="18" height="24" alt=""></span><div class="message-bubble"><p lang="bn">আসসালামু আলাইকুম! আমি অনূবট। কীভাবে সাহায্য করতে পারি?</p><p>Hi! Say hello, or explore the app below.</p>
-              <a class="chat-app-card" href="#download" aria-label="Explore Onubot and go to the app download section"><span class="chat-app-card-logo"><img src="assets/onubot-mark.png" width="34" height="45" alt=""></span><span class="chat-app-card-copy"><strong>Onubot</strong><span class="chat-app-card-cta">Get the app<svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></span></span></a>
-            </div></div>
-          </div>
-          <div class="chat-bottom"><div class="quick-prompts"><span>Try asking</span><button type="button" data-prompt="Matha betha korse">Matha betha korse</button><button type="button" data-prompt="Cardiology doctor book korbo">Cardiology doctor book korbo</button></div><form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">Your question in Bengali or English</label><input id="chat-input" name="message" autocomplete="off" maxlength="1000" placeholder="বাংলা or English…" required><button class="send-button" type="submit" aria-label="Send message"><svg class="icon"><use href="#i-send"/></svg></button></form><a class="demo-contact-link" href="contact.html"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Questions about Onubot? Chat with us</a><p class="demo-disclaimer"><svg class="icon"><use href="#i-lock"/></svg>A product preview, not medical advice. Messages stay in this page.</p></div>
-        </div>
-      </section>
+
 
 <section id="patient-story" class="section patient-story video-hub" aria-labelledby="patient-story-title">
         <div class="story-layout container video-hub-layout">
@@ -309,7 +303,7 @@
       </div>
     </footer>
 
-    <aside class="preview-dock" data-preview-dock aria-label="Ask Onu product preview" hidden><form data-preview-composer><label class="sr-only" for="dock-question">Ask a question in the product preview</label><input id="dock-question" name="question" maxlength="1000" placeholder="Ask Onu about the app…" required><button type="submit" disabled>Ask Onu<svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button><p class="composer-status" data-composer-status role="status" hidden></p></form></aside>
+
     <a id="chat-with-us" class="contact-fab" href="contact.html" aria-label="Contact the Onubot team" title="Get in touch with Onubot"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>Chat with us</span></a>
 
     <dialog id="info-dialog" class="info-dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="dialog-close" aria-label="Close dialog">×</button></form><span class="tool-icon blue"><svg class="icon"><use href="#i-shield"/></svg></span><h2 id="dialog-title"></h2><p id="dialog-copy"></p><button class="button button-blue" id="dialog-done" type="button">Got it</button></dialog>

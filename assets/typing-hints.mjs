@@ -31,13 +31,15 @@ export function initTypingHints(form=document.querySelector('#hero-preview-form'
   function update(){
     clearTimeout(timer);timer=0;
     const focused=document.activeElement===field;
-    const running=inView&&!document.hidden&&!motion.matches&&!focused&&field.value.length===0;
-    field.placeholder=motion.matches&&!focused?hints[0]:original;
+    const chatting=form.classList.contains('chat-started');
+    const running=inView&&!document.hidden&&!motion.matches&&!focused&&!chatting&&field.value.length===0;
+    field.placeholder=chatting?'বাংলা or English…':motion.matches&&!focused?hints[0]:original;
     form.toggleAttribute('data-hint-running',running);overlay.hidden=!running;
     if(running){paint();timer=setTimeout(tick,delay());}
   }
   for(const event of ['focus','blur','input','compositionstart','compositionend'])field.addEventListener(event,update);
   form.addEventListener('reset',()=>queueMicrotask(update));
+  form.addEventListener('hero-chat-statechange',update);
   document.addEventListener('visibilitychange',update);
   motion.addEventListener('change',update);
   if('IntersectionObserver' in window){

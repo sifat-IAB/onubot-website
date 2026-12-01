@@ -26,8 +26,8 @@ export function initCardStack(root=document.querySelector('[data-card-stack]')) 
     states=cards.map((card,index)=>{
       const height=card.getBoundingClientRect().height;
       // Tall panels finish their natural reading scroll before they pin at the bottom.
-      // Reserve space for the floating composer so low controls remain reachable.
-      return {card,height,top:Math.min(headerBottom+20+index*16,innerHeight-height-100),progress:0};
+      // Keep the end of tall panels clear of the viewport edge.
+      return {card,height,top:Math.min(headerBottom+20+index*16,innerHeight-height-24),progress:0};
     });
     for(const state of states){
       state.card.style.setProperty('--stack-top',`${state.top.toFixed(1)}px`);
