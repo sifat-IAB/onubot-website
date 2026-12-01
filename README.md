@@ -2,11 +2,19 @@
 
 A responsive landing page built from the supplied CSS design handoff. Use Node.js 20.12+ and run `npm install`; Nodemailer handles server-side delivery of deletion requests.
 
+## NewDesign1
+
+The `NewDesign1` branch adds a Doctra-inspired alternative design while retaining Onubot's original branding, assets, app previews, and mail endpoints. It uses a floating white navigation bar, a centered conversation hero, mint/blue gradients, navy/teal typography, rounded feature panels, topic shortcuts, and a continuous teal-to-navy download/footer treatment. Inter is used with the existing Bengali fallback. Contact, deletion, and policy pages share the new palette and navigation treatment; policy wording is unchanged.
+
+`assets/design-one.css` is the final homepage design layer. `assets/design-one-pages.css` styles supporting pages. `assets/design-one.mjs` sends the hero, topic, and floating composer questions to the existing scripted preview, without a new AI service or persistence. The floating composer appears after the hero and hides at the main conversation, download section, and footer. Menu resizing, keyboard focus, safe message rendering, and reduced-motion preferences are supported.
+
+The new page sequence is conversation hero → why Onubot/overview → prescription comparison → patient/doctor screens → example topics → chat preview → paired films → FAQ → download/footer. The reference at https://doctra.ai/ informed the visual direction; no Doctra logos, images, copy, doctor profiles, testimonials, or compliance claims are used.
+
 `assets/typography.css` sets a shared reading scale after the section styles: 15–16px main copy, 12–13px captions and labels, and 16px Bengali chat and form text. It also adjusts spacing for the larger text, keeps app cards compact and footer actions in their requested rows, and switches to the menu at tablet widths. Legal document body text is 16px in `legal.css`. The original app screenshots remain unchanged.
 
-The home-page header spans the viewport and stays fixed at the top. Its shared responsive height controls both the page’s top spacing and anchor offset, keeping navigation destinations visible below it. The mobile menu scrolls within the available screen height.
+The home-page header stays fixed at the top. On `NewDesign1`, it is a floating white capsule with responsive side gutters. Its shared responsive height controls anchor offsets, keeping navigation destinations visible below it. The mobile menu scrolls within the available screen height.
 
-The home page follows a shorter flow: hero, three benefits, a shared patient/doctor app showcase, OCR comparison, paired videos, chat preview, download, and FAQ/footer. Soft blue, lavender, and mint cards sit alongside white phone presentations. `assets/refresh.css` supplies the final visual layer: a light hero, clearer heading hierarchy, consistent spacing, subtle depth, and responsive layouts.
+The underlying homepage includes the shared patient/doctor app showcase, OCR comparison, paired videos, chat preview, download, and FAQ/footer. `assets/refresh.css` supplies the earlier visual refinements, with the branch-specific `assets/design-one.css` applied last. Phone presentations remain white, proportional, and uncropped.
 
 The patient/doctor showcase keeps all ten original app screenshots available in one section. Tabs, screen buttons, previous/next arrows, keyboard navigation, a mobile selector, and touch swipes change the selected image. Each audience remembers its selected screen. Phones use CSS perspective and shadows with uncropped, proportional screenshots; reduced-motion settings remove transitions. The initial images load lazily, and later selections decode before appearing. `assets/showcase.mjs` contains the screen data and controller. Original image hashes remain recorded in `docs/original-app-images.json`, `docs/capability-images.json`, and `docs/assistant-images.json`.
 

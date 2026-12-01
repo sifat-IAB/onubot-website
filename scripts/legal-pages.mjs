@@ -52,9 +52,13 @@ for (const document of documents) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escape(document.name)} | Onubot</title>
   <meta name="description" content="Read the Onubot ${escape(document.name)}, last updated 24 November 2026. Contact Anchorblock Technology for support and privacy requests.">
-  <meta name="theme-color" content="#f8fafc">
+  <meta name="theme-color" content="#f4f7fc">
   <link rel="icon" href="assets/onubot-mark.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="legal.css">
+  <link rel="stylesheet" href="assets/design-one-pages.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#document">Skip to document</a>

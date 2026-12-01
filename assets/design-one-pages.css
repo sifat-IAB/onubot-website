@@ -1,0 +1,38 @@
+/* Shared supporting-page treatment for NewDesign1. Policy content stays unchanged. */
+@media screen {
+  :root { --font:"Inter","Noto Sans Bengali",Arial,sans-serif; --ink:#072d69; --muted:#526780; --blue:#007e6a; --teal:#007e6a; --canvas:#f4f7fc; --line:#e0e8ed; }
+  body { background:#f4f7fc; font-family:var(--font); }
+  html { scroll-padding-top:130px; }
+  .contact-header,.deletion-header,.legal-header { position:sticky; top:16px; z-index:5; width:min(1200px,calc(100% - 48px)); min-height:72px; margin:16px auto 0; padding:12px 22px; border:1px solid #e5ebee; border-radius:100px; background:#fffffff5; color:#072d69; box-shadow:0 5px 20px #143e5b06; backdrop-filter:blur(16px); }
+  .contact-brand,.deletion-brand,.legal-brand { color:#072d69; font-weight:600; }
+  .back-link { color:#526780; }
+  .contact-brand > span,.deletion-brand > span { border:1px solid #dbe9e4; background:#f7fcfa; }
+  .contact-intro h1,.deletion-intro h1 { color:#072d69; font-weight:600; }
+  .contact-card,.social-panel,.message-panel,.request-panel { border-color:#e0e8ed; box-shadow:0 6px 20px -17px #183e5b2b; }
+  .contact-icon { background:#e1f5ee; color:#008b75; }
+  .contact-card h2,.social-panel h2,.feedback-panel h2 { color:#173e68; }
+  .contact-intro .eyebrow,.page-eyebrow { color:#007e6a; }
+  .feedback-panel { background:#edf8f3; border-color:#dcebe3; }
+  .social-links a,.social-links button { background:#f5faf8; border-color:#dfebe5; }
+  .form-field input,.form-field textarea { background:#fbfdff; border-color:#dce5ec; }
+  .send-message { border-color:#072d69; background:#072d69; }
+  .send-message:hover:not(:disabled) { background:#0a437e; }
+  .submit-request { background:#007f6b; }
+  .submit-request:hover:not(:disabled) { background:#007461; }
+  .information-panel { border-color:#deebe6; }
+  .delete-panel { background:linear-gradient(140deg,#e5f6ed,#f0f9f7); }
+  .retain-panel { background:linear-gradient(140deg,#e8f3fc,#f2f8fd); }
+  .legal-date { background:#e5f6ee; color:#08785f; }
+  .legal-pdf { background:#f4fcf8; border-color:#cde6da; }
+  .legal-header nav a[aria-current] { color:#00816b; }
+  .legal-header nav a { min-height:40px; display:inline-flex; align-items:center; }
+  .contact-footer,.legal-footer { border-color:#dce6ed; }
+  @media (max-width:700px) {
+    html { scroll-padding-top:170px; }
+    .contact-header,.deletion-header,.legal-header { top:10px; width:calc(100% - 28px); min-height:64px; margin-top:10px; padding:10px 16px; border-radius:25px; gap:12px; }
+    .contact-brand,.deletion-brand { font-size:20px; }
+    .legal-header { flex-wrap:wrap; justify-content:center; }
+    .legal-header nav { flex-wrap:wrap; justify-content:center; gap:8px 18px; }
+    .legal-header nav .back-home { padding-left:0; border-left:0; }
+  }
+}

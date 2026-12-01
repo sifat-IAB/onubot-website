@@ -3,22 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2563eb">
+  <meta name="theme-color" content="#f4f7fc">
   <meta name="description" content="Meet Onubot, your bilingual health companion. Explore prescription clarity, medicine reminders, and doctor consultations, all in one Android app.">
-  <title>Onubot </title>
+  <title>Onubot — Your everyday health companion</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;650;700;750;800&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;650;700;750;800&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="media.css">
   <link rel="stylesheet" href="ocr.css">
   <link rel="stylesheet" href="install.css">
   <link rel="stylesheet" href="assets/typography.css">
   <link rel="stylesheet" href="assets/refresh.css">
+  <link rel="stylesheet" href="assets/design-one.css">
   <script type="module" src="app.mjs"></script>
 </head>
-<body>
+<body class="design-one">
   <a href="#main" class="skip-link">Skip to content</a>
   <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/><path d="m20 2 .6 1.4L22 4l-1.4.6L20 6l-.6-1.4L18 4l1.4-.6L20 2Z"/></symbol>
@@ -47,46 +48,81 @@
 
     <header class="site-header">
       <a class="brand" href="#" aria-label="Onubot home"><span class="brand-mark" aria-hidden="true"><img src="assets/onubot-mark.png" width="24" height="32" alt="" decoding="async"></span><span>Onubot<small>AI CLINICAL CARE</small></span></a>
-      <nav class="desktop-nav" aria-label="Main navigation"><a href="#capabilities">How it helps</a><a href="#features">Patients &amp; doctors</a><a href="#demo">App Preview</a><a href="#faq">FAQ</a></nav>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#capabilities">Why Onubot</a><a href="#features">Patients &amp; doctors</a><a href="#concerns">Explore examples</a><a href="#faq">FAQ</a></nav>
       <a class="button nav-download store-link" href="https://play.google.com/store/apps/details?id=com.anchorblock.onubot" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-play"/></svg>Google Play</a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
-      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#capabilities">How it helps</a><a href="#features">Patients &amp; doctors</a><a href="#ocr-clarity">Prescription clarity</a><a href="#demo">App Preview</a><a href="#faq">FAQ</a><a href="#download">Get the app</a></nav>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#capabilities">Why Onubot</a><a href="#features">Patients &amp; doctors</a><a href="#ocr-clarity">Prescription clarity</a><a href="#concerns">Explore examples</a><a href="#demo">App Preview</a><a href="#faq">FAQ</a><a href="#download">Get the app</a></nav>
     </header>
 
     <main id="main">
-<section class="hero-stage" aria-labelledby="hero-title">
+      <section class="hero-stage" aria-labelledby="hero-title">
         <div class="hero-background" aria-hidden="true"></div>
-        <div class="hero container">
-        <div class="hero-copy">
-        <span class="eyebrow eyebrow-light"><svg class="icon"><use href="#i-spark"/></svg>AI CLINICAL HEALTH COMPANION</span>
-        <h1 id="hero-title">A little clarity.<br><span class="hero-title-accent">A healthier everyday.</span></h1>
-        <p>Understand your prescriptions. Find a doctor. Keep your health story together—in Bangla or English.</p>
-        <a class="button button-white store-link" href="https://play.google.com/store/apps/details?id=com.anchorblock.onubot" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-play"/></svg>Get Onubot</a><a class="hero-secondary-link" href="#demo">See how it works <span aria-hidden="true">↗</span></a>
-        <div class="hero-footnote"><span><svg class="icon"><use href="#i-check"/></svg>Free to download</span><span><svg class="icon"><use href="#i-check"/></svg>বাংলা & English</span></div>
-        </div>
-
-        <figure class="hero-visual" data-reveal>
-          <a class="hero-image-link" href="#patient-story" aria-label="Explore Onubot and watch the patient story">
-            <picture><source srcset="assets/onubot-overview.webp" type="image/webp"><img src="assets/images1.png" width="1377" height="775" fetchpriority="high" decoding="async" alt="Onubot: less hassle, more peace of mind. App screens for prescription review, doctor booking, and your personal health profile."></picture>
-          </a>
-          <figcaption class="hero-visual-caption"><span>Your health, connected.</span><a href="#patient-story">See Onubot in action<svg class="icon"><use href="#i-play-video"/></svg></a></figcaption>
-        </figure>
+        <div class="conversation-hero container">
+          <svg class="hero-spark icon" aria-hidden="true"><use href="#i-spark"/></svg>
+          <h1 id="hero-title">Hi, I’m Onu.<br><span>How are you feeling today?</span></h1>
+          <p class="hero-description">A little support for your health questions, prescriptions,<br class="desktop-break"> and finding the right doctor. In বাংলা or English.</p>
+          <form id="hero-preview-form" class="hero-composer" data-preview-composer>
+            <label class="sr-only" for="hero-question">Your question for the Onubot product preview</label>
+            <textarea id="hero-question" name="question" rows="3" maxlength="1000" placeholder="Tell me what’s on your mind…" required></textarea>
+            <div class="composer-bottom"><span><span class="composer-dot" aria-hidden="true"></span> বাংলা &amp; English</span><button type="submit" disabled>Ask Onu<svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></div>
+            <p class="composer-status" data-composer-status role="status" hidden></p>
+          </form>
+          <p class="hero-preview-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Interactive app preview · No live AI connected</p>
+          <noscript><p class="hero-preview-note">Explore the <a href="#demo">example conversation</a> or <a href="#download">get the app</a>.</p></noscript>
+          <div class="hero-examples" aria-label="Example questions"><span>Try asking</span><button type="button" data-preview-prompt="Matha betha korse">Matha betha korse <span aria-hidden="true">↗</span></button><button type="button" data-preview-prompt="How does prescription scanning work?">Help with a prescription <span aria-hidden="true">↗</span></button><button type="button" data-preview-prompt="Cardiology doctor book korbo">Find a doctor <span aria-hidden="true">↗</span></button></div>
+          <ol class="hero-steps">
+            <li><span class="step-number">01</span><div><h2>Start with a conversation</h2><p>Share what’s on your mind, in words that feel natural.</p></div></li>
+            <li><span class="step-number">02</span><div><h2>Bring the details together</h2><p>Keep prescriptions, visits, and your health story close.</p></div></li>
+            <li><span class="step-number">03</span><div><h2>Take the next step</h2><p>Explore doctors and book a consultation in the app.</p></div></li>
+          </ol>
         </div>
       </section>
 
+
       <section id="capabilities" class="section benefits-section" aria-labelledby="benefits-title">
         <div class="container">
-          <div class="section-heading"><span class="eyebrow">A LITTLE SUPPORT, EVERY DAY</span><h2 id="benefits-title">Less to manage.<br>More peace of mind.</h2><p>Simple tools for the moments that matter to your health.</p></div>
-          <div id="tools" class="tools-grid">
-            <article class="tool-card tool-card-blue"><span class="tool-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span><span class="tool-tag">Prescription clarity</span><h3>From handwriting<br>to understanding.</h3><p>Turn a prescription photo into organized medicine details you can review.</p><a href="#ocr-clarity">See how it works<span class="link-circle"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span></a></article>
-            <article class="tool-card tool-card-lavender"><span class="tool-icon violet"><svg class="icon" aria-hidden="true"><use href="#i-pill"/></svg></span><span class="tool-tag">Everyday care</span><h3>A gentle nudge.<br>At the right time.</h3><p>Keep prescriptions, reminders, and your health details together in one app.</p><a href="#features">Explore your health space<span class="link-circle"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span></a></article>
-            <article class="tool-card tool-card-mint"><span class="tool-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg></span><span class="tool-tag">Doctor consultations</span><h3>A doctor,<br>within reach.</h3><p>Explore online and in-person appointments, with your health story close by.</p><a href="#features">Meet the app<span class="link-circle"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span></a></article>
+          <div class="section-heading"><span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>WHY ONUBOT</span><h2 id="benefits-title">A clearer picture.<br>A more connected journey.</h2><p>From a prescription you’re trying to understand to a doctor you want to speak with, Onubot brings the next steps a little closer.</p></div>
+          <div id="tools" class="intro-feature" data-reveal>
+            <div class="intro-feature-copy"><span class="feature-kicker"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>YOUR EVERYDAY HEALTH COMPANION</span><h3>Your health story.<br>In one familiar place.</h3><p>Keep the little details from becoming a big task. Explore your care in Bangla or English, at your own pace.</p><ul><li>Prescription details you can review</li><li>Doctor visits and your health profile</li><li>A companion for patients and doctors</li></ul><a class="text-action" href="#features">Explore Onubot <span aria-hidden="true">→</span></a></div>
+            <figure class="product-overview"><picture><source srcset="assets/onubot-overview.webp" type="image/webp"><img src="assets/images1.png" width="1377" height="775" loading="lazy" decoding="async" alt="Onubot app screens for prescriptions, doctor booking, and your personal health profile."></picture><figcaption>Your health, a little more connected.<a href="#patient-story">Watch the films <svg class="icon" aria-hidden="true"><use href="#i-play-video"/></svg></a></figcaption></figure>
           </div>
         </div>
       </section>
 
 
-      <section id="features" class="section audience-section" aria-labelledby="features-title" data-audience-showcase data-audience="patient" data-screen="0">
+<section id="ocr-clarity" class="ocr-clarity" aria-labelledby="ocr-title">
+        <div class="ocr-layout container">
+          <div class="ocr-copy" data-reveal>
+            <span class="ocr-eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>PRESCRIPTION OCR</span>
+            <h2 id="ocr-title">From a photo.<br>To a clearer prescription.</h2>
+            <p>One photo. A clearer view of your prescription. See how Onubot brings handwritten medicine names into an organized review screen.</p>
+            <div class="ocr-details">
+              <div><span class="ocr-detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span><div><h3>Start with a photo</h3><p>Capture the prescription you already have.</p></div></div>
+              <div><span class="ocr-detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-pill"/></svg></span><div><h3>Find the details together</h3><p>Review medicine names in a readable list.</p></div></div>
+              <div><span class="ocr-detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><div><h3>You stay in the loop</h3><p>Check the extracted details before saving.</p></div></div>
+            </div>
+            <div class="ocr-actions"><a class="button button-blue store-link" href="https://play.google.com/store/apps/details?id=com.anchorblock.onubot" target="_blank" rel="noopener noreferrer">Try it in Onubot</a><button id="ocr-replay" class="ocr-replay" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>Replay scan</button></div>
+            <p class="ocr-note">Always confirm medicine names and instructions with your doctor or pharmacist.</p>
+          </div>
+
+          <div class="ocr-visual" aria-label="Before and after: a handwritten prescription and the Onubot review screen">
+            <span class="ocr-canvas-label">A LITTLE LESS GUESSWORK</span>
+            <figure class="ocr-shot ocr-original">
+              <div class="ocr-image-frame"><a class="ocr-image-link" href="assets/ocr-prescription-original.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the original prescription photograph"><img src="assets/ocr-prescription.webp" width="640" height="856" loading="lazy" decoding="async" alt="A photograph of a handwritten prescription before scanning."></a><span class="ocr-scan-beam" aria-hidden="true"></span></div>
+              <figcaption><span>BEFORE</span><strong>Your prescription</strong></figcaption>
+            </figure>
+            <div class="ocr-connector" aria-hidden="true"><span></span><div><svg class="icon"><use href="#i-spark"/></svg></div><span></span></div>
+            <figure class="ocr-shot ocr-result">
+              <div class="ocr-image-frame"><a class="ocr-image-link" href="assets/ocr-result-original.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the full Onubot prescription review screenshot"><img src="assets/ocr-result.webp" width="640" height="1256" loading="lazy" decoding="async" alt="Onubot's Review Prescription screen organizing the extracted medicine names for review."></a></div>
+              <figcaption><span>AFTER</span><strong>Organized in Onubot</strong></figcaption>
+            </figure>
+            <span class="ocr-finish"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ready for your review</span>
+          </div>
+          <span id="ocr-status" class="sr-only" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+<section id="features" class="section audience-section" aria-labelledby="features-title" data-audience-showcase data-audience="patient" data-screen="0">
         <div class="container">
           <div class="audience-heading">
             <div><span class="eyebrow">CARE THAT CONNECTS</span><h2 id="features-title">For your health.<br>For your practice.</h2></div>
@@ -160,36 +196,30 @@
         </div>
       </section>
 
-
-<section id="ocr-clarity" class="ocr-clarity" aria-labelledby="ocr-title">
-        <div class="ocr-layout container">
-          <div class="ocr-copy" data-reveal>
-            <span class="ocr-eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>PRESCRIPTION OCR</span>
-            <h2 id="ocr-title">From a photo.<br>To a clearer prescription.</h2>
-            <p>One photo. A clearer view of your prescription. See how Onubot brings handwritten medicine names into an organized review screen.</p>
-            <div class="ocr-details">
-              <div><span class="ocr-detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span><div><h3>Start with a photo</h3><p>Capture the prescription you already have.</p></div></div>
-              <div><span class="ocr-detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-pill"/></svg></span><div><h3>Find the details together</h3><p>Review medicine names in a readable list.</p></div></div>
-              <div><span class="ocr-detail-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><div><h3>You stay in the loop</h3><p>Check the extracted details before saving.</p></div></div>
-            </div>
-            <div class="ocr-actions"><a class="button button-blue store-link" href="https://play.google.com/store/apps/details?id=com.anchorblock.onubot" target="_blank" rel="noopener noreferrer">Try it in Onubot</a><button id="ocr-replay" class="ocr-replay" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>Replay scan</button></div>
-            <p class="ocr-note">Always confirm medicine names and instructions with your doctor or pharmacist.</p>
+      <section id="concerns" class="section topics-section" aria-labelledby="topics-title">
+        <div class="container">
+          <div class="section-heading"><span class="eyebrow">A PLACE TO START</span><h2 id="topics-title">What’s on your mind?</h2><p>Choose an example to explore the Onubot experience.<br class="desktop-break"> Each opens a short, scripted conversation preview.</p></div>
+          <div class="topic-grid">
+            <article class="topic-card"><span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>A headache</h3><p>See a conversation with questions in Bangla.</p><button type="button" data-preview-prompt="Matha betha korse">Try this example <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></article>
+            <article class="topic-card"><span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span><h3>Prescription help</h3><p>Learn about scanning and reviewing a prescription.</p><button type="button" data-preview-prompt="How does prescription scanning work?">Try this example <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></article>
+            <article class="topic-card"><span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><h3>Find a doctor</h3><p>Explore the app’s doctor-booking experience.</p><button type="button" data-preview-prompt="Cardiology doctor book korbo">Try this example <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></article>
+            <article class="topic-card"><span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-pill"/></svg></span><h3>Medicine questions</h3><p>A starting point for understanding medicine details.</p><button type="button" data-preview-prompt="Can Onubot help with medicine questions?">Try this example <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></article>
+            <article class="topic-card"><span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><h3>Your doctor visits</h3><p>Keep your appointments and health story together.</p><button type="button" data-preview-prompt="How do I find my doctor appointments?">Try this example <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></article>
+            <article class="topic-card"><span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></span><h3>A little support</h3><p>Meet your everyday health companion.</p><button type="button" data-preview-prompt="Hello Onubot">Try this example <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></article>
           </div>
+        </div>
+      </section>
 
-          <div class="ocr-visual" aria-label="Before and after: a handwritten prescription and the Onubot review screen">
-            <span class="ocr-canvas-label">A LITTLE LESS GUESSWORK</span>
-            <figure class="ocr-shot ocr-original">
-              <div class="ocr-image-frame"><a class="ocr-image-link" href="assets/ocr-prescription-original.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the original prescription photograph"><img src="assets/ocr-prescription.webp" width="640" height="856" loading="lazy" decoding="async" alt="A photograph of a handwritten prescription before scanning."></a><span class="ocr-scan-beam" aria-hidden="true"></span></div>
-              <figcaption><span>BEFORE</span><strong>Your prescription</strong></figcaption>
-            </figure>
-            <div class="ocr-connector" aria-hidden="true"><span></span><div><svg class="icon"><use href="#i-spark"/></svg></div><span></span></div>
-            <figure class="ocr-shot ocr-result">
-              <div class="ocr-image-frame"><a class="ocr-image-link" href="assets/ocr-result-original.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the full Onubot prescription review screenshot"><img src="assets/ocr-result.webp" width="640" height="1256" loading="lazy" decoding="async" alt="Onubot's Review Prescription screen organizing the extracted medicine names for review."></a></div>
-              <figcaption><span>AFTER</span><strong>Organized in Onubot</strong></figcaption>
-            </figure>
-            <span class="ocr-finish"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Ready for your review</span>
+
+<section id="demo" class="section demo-section container">
+        <div class="section-heading"><span class="eyebrow"><svg class="icon"><use href="#i-chat"/></svg>INTERACTIVE PREVIEW</span><h2>A conversation.<br>A little more clarity.</h2><p>Start in বাংলা or English. Explore a short example, or ask a question of your own.</p></div>
+        <div class="chat-window"><div class="chat-header"><span class="chat-logo"><img src="assets/onubot-mark.png" width="26" height="35" alt="Onubot logo"></span><div><h3>Onubot health companion</h3><p>বাংলা &amp; English</p></div><span class="simulation-badge">APP PREVIEW</span><div class="chat-header-actions"><button class="chat-expand" type="button" aria-expanded="false" aria-controls="chat-messages" aria-label="Read the full example conversation">Read full</button><button class="reset-chat" type="button" aria-label="Reset conversation">Reset</button></div></div>
+          <div id="chat-messages" class="chat-messages" role="log" aria-label="Demo conversation" aria-live="polite" aria-relevant="additions">
+            <div class="message assistant-message"><span class="message-avatar" aria-hidden="true"><img src="assets/onubot-mark.png" width="18" height="24" alt=""></span><div class="message-bubble"><p lang="bn">আসসালামু আলাইকুম! আমি অনূবট। কীভাবে সাহায্য করতে পারি?</p><p>Hi! Say hello, or explore the app below.</p>
+              <a class="chat-app-card" href="#download" aria-label="Explore Onubot and go to the app download section"><span class="chat-app-card-logo"><img src="assets/onubot-mark.png" width="34" height="45" alt=""></span><span class="chat-app-card-copy"><strong>Onubot</strong><span class="chat-app-card-cta">Get the app<svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></span></span></a>
+            </div></div>
           </div>
-          <span id="ocr-status" class="sr-only" role="status" aria-live="polite"></span>
+          <div class="chat-bottom"><div class="quick-prompts"><span>Try asking</span><button type="button" data-prompt="Matha betha korse">Matha betha korse</button><button type="button" data-prompt="Cardiology doctor book korbo">Cardiology doctor book korbo</button></div><form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">Your question in Bengali or English</label><input id="chat-input" name="message" autocomplete="off" maxlength="1000" placeholder="বাংলা or English…" required><button class="send-button" type="submit" aria-label="Send message"><svg class="icon"><use href="#i-send"/></svg></button></form><a class="demo-contact-link" href="contact.html"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Questions about Onubot? Chat with us</a><p class="demo-disclaimer"><svg class="icon"><use href="#i-lock"/></svg>A product preview, not medical advice. Messages stay in this page.</p></div>
         </div>
       </section>
 
@@ -211,23 +241,13 @@
         </div>
       </section>
 
-<section id="demo" class="section demo-section container">
-        <div class="section-heading"><span class="eyebrow"><svg class="icon"><use href="#i-chat"/></svg>INTERACTIVE PREVIEW</span><h2>A little conversation.<br>A clearer next step.</h2><p>Start in বাংলা or English. Explore a short example, or ask a question of your own.</p></div>
-        <div class="chat-window"><div class="chat-header"><span class="chat-logo"><img src="assets/onubot-mark.png" width="26" height="35" alt="Onubot logo"></span><div><h3>Onubot health companion</h3><p>বাংলা &amp; English</p></div><span class="simulation-badge">APP PREVIEW</span><div class="chat-header-actions"><button class="chat-expand" type="button" aria-expanded="false" aria-controls="chat-messages" aria-label="Read the full example conversation">Read full</button><button class="reset-chat" type="button" aria-label="Reset conversation">Reset</button></div></div>
-          <div id="chat-messages" class="chat-messages" role="log" aria-label="Demo conversation" aria-live="polite" aria-relevant="additions">
-            <div class="message assistant-message"><span class="message-avatar" aria-hidden="true"><img src="assets/onubot-mark.png" width="18" height="24" alt=""></span><div class="message-bubble"><p lang="bn">আসসালামু আলাইকুম! আমি অনূবট। কীভাবে সাহায্য করতে পারি?</p><p>Hi! Say hello, or explore the app below.</p>
-              <a class="chat-app-card" href="#download" aria-label="Explore Onubot and go to the app download section"><span class="chat-app-card-logo"><img src="assets/onubot-mark.png" width="34" height="45" alt=""></span><span class="chat-app-card-copy"><strong>Onubot</strong><span class="chat-app-card-cta">Get the app<svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Google Play</span></span></span></a>
-            </div></div>
-          </div>
-          <div class="chat-bottom"><div class="quick-prompts"><span>Try asking</span><button type="button" data-prompt="Matha betha korse">Matha betha korse</button><button type="button" data-prompt="Cardiology doctor book korbo">Cardiology doctor book korbo</button></div><form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">Your question in Bengali or English</label><input id="chat-input" name="message" autocomplete="off" maxlength="1000" placeholder="বাংলা or English…" required><button class="send-button" type="submit" aria-label="Send message"><svg class="icon"><use href="#i-send"/></svg></button></form><a class="demo-contact-link" href="contact.html"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Questions about Onubot? Chat with us</a><p class="demo-disclaimer"><svg class="icon"><use href="#i-lock"/></svg>A product preview, not medical advice. Messages stay in this page.</p></div>
-        </div>
-      </section>
+<section id="faq" class="section faq-section container"><div class="section-heading"><span class="eyebrow">A LITTLE MORE TO KNOW</span><h2>A little more<br>about Onubot.</h2></div><div class="faq-list"><details><summary>How does the prescription scanner work?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>The scanner is designed to help organize handwritten prescription information into readable medicine names and instructions. Handwriting recognition can make mistakes, so always check the original prescription with a doctor or pharmacist before taking medicine.</p></details><details><summary>Can I book in-person and video doctor visits?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>The app brings together online and in-person doctor booking options. Available doctors, consultation times, fees, and locations are shown in the app.</p></details><details><summary>How much do consultations cost?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>Fees depend on the doctor and appointment option. Check the app for current fees and availability before booking.</p></details><details><summary>Is the assistant on this website a real AI?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>This website includes a scripted, interactive product preview. It is not connected to a live AI service, does not store your messages, and cannot diagnose conditions or prescribe treatments. Consult a qualified professional for medical advice.</p></details></div></section>
 
 <section id="download" class="download-section container">
         <div class="download-panel">
           <div class="download-copy">
             <span class="eyebrow eyebrow-light">A LITTLE STEP TOWARD BETTER HEALTH</span>
-            <h2>Your everyday care.<br>Starts right here.</h2>
+            <h2>Your health companion.<br>Wherever life takes you.</h2>
             <a class="button store-button store-link" href="https://play.google.com/store/apps/details?id=com.anchorblock.onubot" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-play"/></svg><span><small>Find it on</small>Google Play</span></a>
             <span class="download-note">For Android &#183; Free to download &#183; &#x9ac;&#x9be;&#x982;&#x9b2;&#x9be; &amp; English</span>
           </div>
@@ -242,8 +262,6 @@
 </div></div>
         </div>
       </section>
-
-<section id="faq" class="section faq-section container"><div class="section-heading"><span class="eyebrow">A LITTLE MORE TO KNOW</span><h2>A few things<br>worth knowing.</h2></div><div class="faq-list"><details><summary>How does the prescription scanner work?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>The scanner is designed to help organize handwritten prescription information into readable medicine names and instructions. Handwriting recognition can make mistakes, so always check the original prescription with a doctor or pharmacist before taking medicine.</p></details><details><summary>Can I book in-person and video doctor visits?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>The app brings together online and in-person doctor booking options. Available doctors, consultation times, fees, and locations are shown in the app.</p></details><details><summary>How much do consultations cost?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>Fees depend on the doctor and appointment option. Check the app for current fees and availability before booking.</p></details><details><summary>Is the assistant on this website a real AI?<span class="faq-chevron"><svg class="icon"><use href="#i-chevron"/></svg></span></summary><p>This website includes a scripted, interactive product preview. It is not connected to a live AI service, does not store your messages, and cannot diagnose conditions or prescribe treatments. Consult a qualified professional for medical advice.</p></details></div></section>
     </main>
 
     <footer id="footer" class="site-footer container">
@@ -290,6 +308,7 @@
       </div>
     </footer>
 
+    <aside class="preview-dock" data-preview-dock aria-label="Ask Onu product preview" hidden><form data-preview-composer><label class="sr-only" for="dock-question">Ask a question in the product preview</label><input id="dock-question" name="question" maxlength="1000" placeholder="Ask Onu about the app…" required><button type="submit" disabled>Ask Onu<svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button><p class="composer-status" data-composer-status role="status" hidden></p></form></aside>
     <a id="chat-with-us" class="contact-fab" href="contact.html" aria-label="Contact the Onubot team" title="Get in touch with Onubot"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>Chat with us</span></a>
 
     <dialog id="info-dialog" class="info-dialog" aria-labelledby="dialog-title"><form method="dialog"><button class="dialog-close" aria-label="Close dialog">×</button></form><span class="tool-icon blue"><svg class="icon"><use href="#i-shield"/></svg></span><h2 id="dialog-title"></h2><p id="dialog-copy"></p><button class="button button-blue" id="dialog-done" type="button">Got it</button></dialog>
