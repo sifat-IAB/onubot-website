@@ -64,7 +64,9 @@
           <p class="hero-description">A little support for your health questions, prescriptions,<br class="desktop-break"> and finding the right doctor. In বাংলা or English.</p>
           <form id="hero-preview-form" class="hero-composer" data-preview-composer>
             <label class="sr-only" for="hero-question">Your question for the Onubot product preview</label>
-            <textarea id="hero-question" name="question" rows="3" maxlength="1000" placeholder="Tell me what’s on your mind…" required></textarea>
+            <textarea id="hero-question" name="question" rows="3" maxlength="1000" placeholder="Tell me what’s on your mind…" aria-describedby="hero-question-examples" required></textarea>
+            <span id="hero-question-examples" class="sr-only">Example questions: আমার মাথা ব্যথা করছে। ডাক্তার দেখাবো।</span>
+            <span class="hero-typing-hint" data-typing-hint lang="bn" aria-hidden="true" hidden><span data-typing-text></span><span class="typing-hint-caret"></span></span>
             <div class="composer-bottom"><span><span class="composer-dot" aria-hidden="true"></span> বাংলা &amp; English</span><button type="submit" disabled>Ask Onu<svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></div>
             <p class="composer-status" data-composer-status role="status" hidden></p>
           </form>
