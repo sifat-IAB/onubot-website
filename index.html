@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="assets/typography.css">
   <link rel="stylesheet" href="assets/refresh.css">
   <link rel="stylesheet" href="assets/design-one.css">
+  <link rel="stylesheet" href="assets/card-stack.css">
   <script type="module" src="app.mjs"></script>
 </head>
 <body class="design-one">
@@ -80,18 +81,14 @@
 
 
       <section id="capabilities" class="section benefits-section" aria-labelledby="benefits-title">
-        <div class="container">
-          <div class="section-heading"><span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>WHY ONUBOT</span><h2 id="benefits-title">A clearer picture.<br>A more connected journey.</h2><p>From a prescription you’re trying to understand to a doctor you want to speak with, Onubot brings the next steps a little closer.</p></div>
-          <div id="tools" class="intro-feature" data-reveal>
+        <div class="stack-introduction container"><div class="section-heading"><span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>WHY ONUBOT</span><h2 id="benefits-title">A clearer picture.<br>A more connected journey.</h2><p>From a prescription you’re trying to understand to a doctor you want to speak with, Onubot brings the next steps a little closer.</p></div></div>
+        <div class="feature-stack container" data-card-stack>
+          <article class="stack-card" data-stack-card="0" aria-label="Your everyday health companion"><div id="tools" class="intro-feature stack-face">
             <div class="intro-feature-copy"><span class="feature-kicker"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>YOUR EVERYDAY HEALTH COMPANION</span><h3>Your health story.<br>In one familiar place.</h3><p>Keep the little details from becoming a big task. Explore your care in Bangla or English, at your own pace.</p><ul><li>Prescription details you can review</li><li>Doctor visits and your health profile</li><li>A companion for patients and doctors</li></ul><a class="text-action" href="#features">Explore Onubot <span aria-hidden="true">→</span></a></div>
             <figure class="product-overview"><picture><source srcset="assets/onubot-overview.webp" type="image/webp"><img src="assets/images1.png" width="1377" height="775" loading="lazy" decoding="async" alt="Onubot app screens for prescriptions, doctor booking, and your personal health profile."></picture><figcaption>Your health, a little more connected.<a href="#patient-story">Watch the films <svg class="icon" aria-hidden="true"><use href="#i-play-video"/></svg></a></figcaption></figure>
-          </div>
-        </div>
-      </section>
-
-
-<section id="ocr-clarity" class="ocr-clarity" aria-labelledby="ocr-title">
-        <div class="ocr-layout container">
+          </div></article>
+          <section id="ocr-clarity" class="ocr-clarity stack-card" data-stack-card="1" aria-labelledby="ocr-title">
+        <div class="ocr-layout stack-face">
           <div class="ocr-copy" data-reveal>
             <span class="ocr-eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>PRESCRIPTION OCR</span>
             <h2 id="ocr-title">From a photo.<br>To a clearer prescription.</h2>
@@ -121,9 +118,8 @@
           <span id="ocr-status" class="sr-only" role="status" aria-live="polite"></span>
         </div>
       </section>
-
-<section id="features" class="section audience-section" aria-labelledby="features-title" data-audience-showcase data-audience="patient" data-screen="0">
-        <div class="container">
+          <section id="features" class="section audience-section stack-card" data-stack-card="2" aria-labelledby="features-title" data-audience-showcase data-audience="patient" data-screen="0">
+        <div class="stack-face">
           <div class="audience-heading">
             <div><span class="eyebrow">CARE THAT CONNECTS</span><h2 id="features-title">For your health.<br>For your practice.</h2></div>
             <div class="audience-tabs" role="tablist" aria-label="Explore Onubot for patients or doctors"><button id="audience-tab-patient" type="button" role="tab" aria-selected="true" aria-controls="audience-panel" data-audience="patient">For patients</button><button id="audience-tab-doctor" type="button" role="tab" aria-selected="false" aria-controls="audience-panel" tabindex="-1" data-audience="doctor">For doctors</button></div>
@@ -146,7 +142,11 @@
               <span class="sr-only" data-showcase-status role="status" aria-live="polite"></span>
             </div>
           </div>
-          <div id="connected-care" class="care-connection-strip">
+
+        </div>
+      </section>
+        </div>
+        <div class="stacked-care container"><div id="connected-care" class="care-connection-strip">
             <div class="care-network" data-care-network role="img" aria-label="Smiling doctors and patients connected through the Onubot logo, with gentle pulses flowing between them.">
             <svg class="care-network-art" viewBox="0 0 360 340" aria-hidden="true" focusable="false">
               <defs>
@@ -192,8 +192,7 @@
             </svg>
           </div>
             <div><span class="eyebrow">BETTER, TOGETHER</span><h3>A thoughtful connection.<br>Between you and your doctor.</h3><p>One place for your questions, appointments, and the next step in your care.</p></div>
-          </div>
-        </div>
+          </div></div>
       </section>
 
       <section id="concerns" class="section topics-section" aria-labelledby="topics-title">

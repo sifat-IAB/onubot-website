@@ -4,6 +4,7 @@ import { initOcrPreview } from './ocr.mjs';
 import { initAudienceShowcase } from './assets/showcase.mjs';
 import { initInstallPreview } from './install.mjs';
 import { initDesignOne } from './assets/design-one.mjs';
+import { initCardStack } from './assets/card-stack.mjs';
 
 const menuButton = document.querySelector('.menu-toggle');
 const mobileNav = document.querySelector('#mobile-nav');
@@ -381,3 +382,4 @@ if (careNetwork) {
 }
 
 initDesignOne();
+initCardStack();

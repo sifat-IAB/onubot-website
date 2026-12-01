@@ -1,0 +1,38 @@
+/* Native scroll stacking. Without JavaScript or with reduced motion, cards stay in normal flow. */
+.design-one #capabilities.benefits-section { padding-bottom:48px; }
+.stack-introduction .section-heading { margin-bottom:0; }
+.design-one .feature-stack { position:relative; isolation:isolate; display:flex; flex-direction:column; align-items:stretch; gap:32px; margin-top:44px; }
+.design-one .feature-stack > .stack-card { position:relative; align-self:stretch; width:100%; min-width:0; margin:0; padding:0; border:0; background:transparent; }
+.design-one .feature-stack #ocr-clarity,.design-one .feature-stack #features.audience-section { margin:0; padding:0; border:0; background:transparent; }
+.feature-stack > [data-stack-card="0"] { z-index:1; }
+.feature-stack > [data-stack-card="1"] { z-index:2; }
+.feature-stack > [data-stack-card="2"] { z-index:3; }
+.design-one .feature-stack[data-stack-active] > .stack-card { position:sticky; top:var(--stack-top,112px); }
+.design-one .feature-stack .stack-face { position:relative; width:100%; margin:0; transform-origin:50% 0; border-radius:26px; box-shadow:0 12px 36px -24px #15375c45; }
+.design-one .feature-stack[data-stack-active] .stack-face { transform:scale(calc(1 - var(--stack-progress,0) * .035)); }
+.feature-stack .stack-face::after { content:""; position:absolute; inset:0; z-index:5; border-radius:inherit; background:#12365c; opacity:calc(var(--stack-progress,0) * .09); pointer-events:none; }
+.design-one .feature-stack .intro-feature { margin-top:0; }
+.design-one .feature-stack .ocr-layout { width:100%; }
+.design-one .feature-stack #features > .stack-face { padding:36px 38px 32px; border:1px solid #e1ebee; border-bottom:5px solid #00aa8e; background:#fff; }
+.design-one .feature-stack .audience-heading h2 { font-size:34px; }
+.design-one .feature-stack .audience-heading { margin-bottom:8px; }
+.design-one .stacked-care { margin-top:35px; }
+.design-one .stacked-care .care-connection-strip { margin-top:0; }
+@media (max-width:1100px) {
+  .design-one .feature-stack #features > .stack-face { padding:29px; }
+  .design-one .feature-stack .audience-heading h2 { font-size:31px; }
+}
+@media (max-width:600px) {
+  .design-one #capabilities.benefits-section { padding-bottom:34px; }
+  .design-one .feature-stack { gap:24px; margin-top:29px; }
+  .design-one .feature-stack .stack-face { border-radius:23px; }
+  .design-one .feature-stack .ocr-layout { width:100%; margin-inline:0; }
+  .design-one .feature-stack #features > .stack-face { padding:25px 18px 24px; }
+  .design-one .feature-stack .audience-heading h2 { font-size:29px; }
+  .design-one .stacked-care { margin-top:27px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .design-one .feature-stack[data-stack-active] > .stack-card { position:relative; top:auto; }
+  .design-one .feature-stack .stack-face { transform:none; }
+  .feature-stack .stack-face::after { opacity:0; }
+}
