@@ -11,6 +11,7 @@
   --brand-mint:#e8faf1;
   --brand-canvas:#f5f9fb;
   --brand-line:#dce7ee;
+  --brand-care:#075f4c;
   --blue:var(--brand-cobalt);
   --blue-dark:var(--brand-cobalt-dark);
   --teal:var(--brand-green-ink);
@@ -107,15 +108,15 @@ body.design-one { background:var(--brand-canvas); color:var(--brand-ink); }
 .design-one .faq-list p a { color:var(--brand-cobalt); text-decoration:underline; text-underline-offset:3px; }
 .design-one .faq-list details { border-bottom-color:#dbe6ee; }
 .design-one .faq-chevron { color:var(--brand-cobalt); border-color:#d0daef; background:#f3f7ff; }
-.design-one #download .download-panel { background:radial-gradient(ellipse at 95% 5%,#00d68a30,transparent 50%),linear-gradient(150deg,#007950,#416c86 49%,#2038ae 95%); }
+.design-one #download .download-panel { background:linear-gradient(150deg,#087458,var(--brand-care) 75%); }
 .design-one .download-copy .eyebrow { color:#f1fff8; background:#ffffff0d; }
-.design-one .download-note,.design-one .install-preview-eyebrow { color:#e0edf7; }
+.design-one .download-note,.design-one .install-preview-eyebrow { color:#d9efe5; }
 .design-one .install-status { color:#f0fff8; }
-.design-one .footer-card { background:#2038ae; }
+.design-one .footer-card { background:var(--brand-care); }
 .design-one .footer-brand { color:#fff; }
 .design-one .footer-brand-block > p,.design-one .footer-social small,.design-one .footer-notices p,
-.design-one .footer-bottom,.design-one .footer-copyright,.design-one .footer-trust { color:#d6e4f5; }
-.design-one .footer-made,.design-one .footer-overline { color:#d5e4f4; }
+.design-one .footer-bottom,.design-one .footer-copyright,.design-one .footer-trust { color:#d8eee5; }
+.design-one .footer-made,.design-one .footer-overline { color:#d8eee5; }
 .design-one .footer-builder,.design-one .footer-notices h2 { color:#edf4ff; }
 .design-one .footer-builder strong,.design-one .footer-social strong { color:#fff; }
 .design-one .footer-notices h2::before { background:var(--brand-green); }
@@ -124,6 +125,16 @@ body.design-one { background:var(--brand-canvas); color:var(--brand-ink); }
 .design-one .footer-actions > .footer-store { background:#fff; color:var(--brand-cobalt-dark); border-color:#fff; }
 .design-one .footer-trust span:first-child { color:#b5f8d8; }
 .design-one .footer-logo { background:#fff; }
+.design-one .footer-app-link { margin-top:18px; }
+.design-one .footer-app-link .footer-store { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 15px; border:1px solid #ffffff45; border-radius:12px; background:#fff; color:var(--brand-care); font-size:13px; line-height:1.5; }
+.design-one .footer-app-link .footer-store:hover { background:#e8faf1; }
+.design-one .footer-app-link .icon { width:16px; height:16px; }
+.design-one .footer-app-link .footer-external { width:13px; height:13px; }
+.design-one .footer-bottom { flex-wrap:wrap; align-items:center; gap:12px 28px; padding-top:22px; }
+.design-one .footer-copyright { flex:1 1 auto; }
+.design-one .footer-policy-links { display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:0 22px; }
+.design-one .footer-policy-links a { display:inline-flex; align-items:center; min-height:44px; color:#d8eee5; font-size:13px; line-height:1.5; text-decoration:none; }
+.design-one .footer-policy-links a:hover { color:#fff; text-decoration:underline; text-underline-offset:4px; }
 .design-one .footer-card a:focus-visible,.design-one .footer-card button:focus-visible,
 .design-one .download-panel a:focus-visible,.design-one .download-panel button:focus-visible { outline:3px solid #b5f8d8; outline-offset:4px; }
 .design-one .contact-fab { background:var(--brand-cobalt); box-shadow:0 8px 22px #1c37d32b; }
@@ -146,6 +157,9 @@ body.design-one { background:var(--brand-canvas); color:var(--brand-ink); }
   .legal-header nav a[aria-current] { color:var(--brand-cobalt); }
 }
 @media (max-width:600px) {
+  .design-one .footer-bottom { align-items:flex-start; gap:10px; }
+  .design-one .footer-copyright { flex-basis:auto; }
+  .design-one .footer-policy-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; column-gap:18px; }
   .hero-brand-emblem { width:64px; height:64px; padding:5px; border-radius:21px; margin-bottom:18px; }
   .hero-brand-emblem img { width:38px; height:51px; }
   .hero-has-conversation .hero-brand-emblem { width:44px; height:44px; padding:3px; border-radius:14px; }
