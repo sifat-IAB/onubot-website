@@ -108,19 +108,22 @@ body.design-one { background:var(--brand-canvas); color:var(--brand-ink); }
 .design-one .faq-list p a { color:var(--brand-cobalt); text-decoration:underline; text-underline-offset:3px; }
 .design-one .faq-list details { border-bottom-color:#dbe6ee; }
 .design-one .faq-chevron { color:var(--brand-cobalt); border-color:#d0daef; background:#f3f7ff; }
-.design-one #download .download-panel { background:linear-gradient(150deg,#087458,var(--brand-care) 75%); }
-.design-one .download-copy .eyebrow { color:#f1fff8; background:#ffffff0d; }
-.design-one .download-note,.design-one .install-preview-eyebrow { color:#d9efe5; }
-.design-one .install-status { color:#f0fff8; }
-.design-one .footer-card { background:var(--brand-care); }
-.design-one .footer-brand { color:#fff; }
+.design-one #download .download-panel { background:linear-gradient(180deg,#eefaf2,#d5eedf); }
+.design-one .download-copy h2 { color:#214d3d; }
+.design-one .download-copy .eyebrow { color:#315f49; border-color:#a8cbb6; background:#ffffff66; }
+.design-one .download-note,.design-one .install-preview-eyebrow { color:#466657; }
+.design-one .install-status,.design-one .install-preview-caption { color:#275b43; }
+.design-one .install-preview-state > i { background:#39825c; }
+.design-one .download-art::before,.design-one .download-art::after { border-color:#3b78501a; }
+.design-one .footer-card { background:linear-gradient(180deg,#d5eedf,#f0f9f3); color:#214d3d; }
+.design-one .footer-brand { color:#214d3d; }
 .design-one .footer-brand-block > p,.design-one .footer-social small,.design-one .footer-notices p,
-.design-one .footer-bottom,.design-one .footer-copyright,.design-one .footer-trust { color:#d8eee5; }
-.design-one .footer-made,.design-one .footer-overline { color:#d8eee5; }
-.design-one .footer-builder,.design-one .footer-notices h2 { color:#edf4ff; }
-.design-one .footer-builder strong,.design-one .footer-social strong { color:#fff; }
+.design-one .footer-bottom,.design-one .footer-copyright,.design-one .footer-trust { color:#466657; }
+.design-one .footer-made,.design-one .footer-overline { color:#466657; }
+.design-one .footer-builder,.design-one .footer-notices h2 { color:#315f49; }
+.design-one .footer-builder strong,.design-one .footer-social strong { color:#214d3d; }
 .design-one .footer-notices h2::before { background:var(--brand-green); }
-.design-one .footer-social,.design-one .footer-actions > a { background:#ffffff0b; border-color:#ffffff30; color:#eff5ff; }
+.design-one .footer-social,.design-one .footer-actions > a { background:#ffffff80; border-color:#abcdb8; color:#315f49; }
 .design-one .footer-actions > a .icon { color:#a4f2ce; }
 .design-one .footer-actions > .footer-store { background:#fff; color:var(--brand-cobalt-dark); border-color:#fff; }
 .design-one .footer-trust span:first-child { color:#b5f8d8; }
@@ -130,13 +133,13 @@ body.design-one { background:var(--brand-canvas); color:var(--brand-ink); }
 .design-one .footer-app-link .footer-store:hover { background:#e8faf1; }
 .design-one .footer-app-link .icon { width:16px; height:16px; }
 .design-one .footer-app-link .footer-external { width:13px; height:13px; }
-.design-one .footer-bottom { flex-wrap:wrap; align-items:center; gap:12px 28px; padding-top:22px; }
+.design-one .footer-bottom { flex-wrap:wrap; align-items:center; gap:12px 28px; padding-top:22px; border-top-color:#91b49e80; }
 .design-one .footer-copyright { flex:1 1 auto; }
 .design-one .footer-policy-links { display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:0 22px; }
-.design-one .footer-policy-links a { display:inline-flex; align-items:center; min-height:44px; color:#d8eee5; font-size:13px; line-height:1.5; text-decoration:none; }
-.design-one .footer-policy-links a:hover { color:#fff; text-decoration:underline; text-underline-offset:4px; }
+.design-one .footer-policy-links a { display:inline-flex; align-items:center; min-height:44px; color:#315f49; font-size:13px; line-height:1.5; text-decoration:none; }
+.design-one .footer-policy-links a:hover { color:var(--brand-care); text-decoration:underline; text-underline-offset:4px; }
 .design-one .footer-card a:focus-visible,.design-one .footer-card button:focus-visible,
-.design-one .download-panel a:focus-visible,.design-one .download-panel button:focus-visible { outline:3px solid #b5f8d8; outline-offset:4px; }
+.design-one .download-panel a:focus-visible,.design-one .download-panel button:focus-visible { outline:3px solid #17674e; outline-offset:4px; }
 .design-one .contact-fab { background:var(--brand-cobalt); box-shadow:0 8px 22px #1c37d32b; }
 @media screen {
   body:not(.design-one) { background:var(--brand-canvas); color:var(--brand-ink); }
